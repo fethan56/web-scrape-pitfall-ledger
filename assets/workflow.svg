@@ -1,0 +1,51 @@
+<svg role="img" viewBox="0 0 680 760" width="100%" xmlns="http://www.w3.org/2000/svg">
+<title>网页链接抓取标准流程图</title>
+<desc>从收到链接到交付推送的五阶段流程：触发、准备、抓取处理、归档交付、消息推送。</desc>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<style>
+.tt{font:500 14px -apple-system,'PingFang SC','Microsoft YaHei',sans-serif;fill:#1e293b}
+.ts{font:400 13px -apple-system,'PingFang SC','Microsoft YaHei',sans-serif;fill:#475569}
+.tn{font:400 12px -apple-system,'PingFang SC','Microsoft YaHei',sans-serif;fill:#64748b}
+.arr{stroke:#94a3b8;stroke-width:1.5;fill:none;marker-end:url(#arrowhead)}
+</style>
+
+<rect x="60" y="40" width="560" height="68" rx="12" fill="#fef2f2" stroke="#f87171" stroke-width="0.5"/>
+<text class="tt" x="84" y="66" fill="#1e293b" dominant-baseline="central">01 · 触发｜收到链接即执行</text>
+<text class="ts" x="84" y="90" dominant-baseline="central">第一动作就开抓，不追问意图、不等待额外指令</text>
+
+<line class="arr" x1="340" y1="108" x2="340" y2="146"/>
+
+<rect x="60" y="148" width="560" height="90" rx="12" fill="#eff6ff" stroke="#60a5fa" stroke-width="0.5"/>
+<text class="tt" x="84" y="172" dominant-baseline="central">02 · 准备｜动手前先查四件事</text>
+<text class="ts" x="84" y="196" dominant-baseline="central">验收标准 · 坑位台账 · 归档索引 · 归属路由表</text>
+<text class="ts" x="84" y="218" dominant-baseline="central">按平台分流选定工具（头条 / 视频号 / 抖音 / B站…）</text>
+
+<line class="arr" x1="340" y1="238" x2="340" y2="276"/>
+
+<rect x="60" y="278" width="560" height="130" rx="12" fill="#eff6ff" stroke="#60a5fa" stroke-width="0.5"/>
+<text class="tt" x="84" y="302" dominant-baseline="central">03 · 抓取处理｜一口气跑完，不中途请示</text>
+<text class="ts" x="84" y="326" dominant-baseline="central">抓元信息 + 正文全文／逐字稿（默认 90 秒段转写）</text>
+<text class="ts" x="84" y="352" dominant-baseline="central">评论五步全平台无例外 → 提炼群众观点 + 业务含义</text>
+<text class="ts" x="84" y="378" dominant-baseline="central">事实核查表：逐条标 成立／存疑／不实 + 机构 + 来源</text>
+
+<line class="arr" x1="340" y1="408" x2="340" y2="446"/>
+
+<rect x="60" y="448" width="560" height="150" rx="12" fill="#eff6ff" stroke="#60a5fa" stroke-width="0.5"/>
+<text class="tt" x="84" y="472" dominant-baseline="central">04 · 归档交付｜只留结果</text>
+<text class="ts" x="84" y="498" dominant-baseline="central">成文·命名·目录·双查重 · 按正文核心主题命名窗口</text>
+<text class="ts" x="84" y="524" dominant-baseline="central">机器门禁 FAIL 清零才放行（防臆造 + 时间锚点）</text>
+<text class="ts" x="84" y="550" dominant-baseline="central">清过程件 · 呈现成稿 · 追加索引 · 写工作日志</text>
+
+<line class="arr" x1="340" y1="598" x2="340" y2="636"/>
+
+<rect x="60" y="638" width="560" height="82" rx="12" fill="#fef2f2" stroke="#f87171" stroke-width="0.5"/>
+<text class="tt" x="84" y="662" dominant-baseline="central">05 · 推送｜对话消息直接发</text>
+<text class="ts" x="84" y="686" dominant-baseline="central">一句话总结 + 摘要 + 给使用者的业务建议</text>
+<text class="ts" x="84" y="706" dominant-baseline="central">详情进归档文档，不在消息里堆全文</text>
+
+<text class="tn" x="60" y="744" dominant-baseline="central">全程护栏：拿不到就标边界不编 · 同一错改两次升检查项、三次写脚本拦</text>
+</svg>
