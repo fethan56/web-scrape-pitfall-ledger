@@ -5,7 +5,7 @@ display_name_en: Web Link Scraping Guide - 45 Field-Tested Pitfall Fixes
 description: 网页链接抓取、网页抓取、视频下载、评论采集、音频转文字的高效避坑指南，收录 45 条实战踩坑，每条带现象、根因、拦截方式与复发次数。覆盖头条/西瓜、微信视频号、抖音、B站等平台的字段漂移、假视频文件、回流链接、Cookie 风控、评论非全量、长音频静默截断、专名识别错误、纯音乐误判、归档过期等真实故障。当用户说"帮我抓这个链接""这个网页抓不到""视频下载失败""爬虫被封了""评论抓不全""视频转文字出错""抓取结果不对"时使用。内含六份平台分册、一份交付前检查清单、一份拦截设施设计指南（分类器/输出契约/失败交付卡/幂等去重/音频体检五套设施的设计方法）。纯知识包，离线可读，不联网、不需要 API Key、不需装任何脚本。触发词：网页链接抓取、链接抓取、链接下载、网页抓取、爬虫、反爬、抓取失败、视频下载、视频号下载、抖音下载、头条视频、评论采集、逐字稿、音频转文字、语音识别、字段漂移、风控、Cookie 失效。
 description_zh: 网页抓取、视频下载、评论采集、音频转文字的全流程避坑台账，收录 45 条实战踩坑，每条带现象、根因、拦截方式与复发次数。覆盖头条/西瓜、视频号、抖音、B站等平台的字段漂移、假视频文件、回流链接、Cookie 风控、评论非全量、长音频静默截断、专名识别错、纯音乐误判、归档过期等真实故障。当用户说"帮我抓这个链接""这个网页抓不到""视频下载失败""爬虫被封了""评论抓不全""视频转文字出错"时使用。内含六份平台分册、一份交付前检查清单、一份拦截设施设计指南（分类器/输出契约/失败交付卡/幂等去重/音频体检五套设施的设计方法）。纯知识包，离线可读。触发词：网页抓取、爬虫、反爬、抓取失败、视频下载、视频号、抖音、头条、评论采集、逐字稿、音频转文字、字段漂移、风控、Cookie 失效。
 description_en: A field-tested pitfall ledger for web scraping, video downloading, comment collection and audio transcription. 45 real failures, each with symptom, root cause, how it was blocked, and recurrence count. Covers Toutiao/Xigua, WeChat Channels, Douyin and Bilibili - field drift, fake video files, share-reflux links, cookie risk control, partial comment sets, silently truncated transcripts, misheard proper nouns, music mistaken for speech, expired archive links. Use when a scrape fails, a video will not download, comments come back partial, or a transcript looks wrong. Ships six platform volumes, a pre-delivery checklist and a design guide for five interception mechanisms. Pure knowledge pack, offline, no API key, no scripts. Keywords - web scraping, crawler, anti-bot, video download, transcription.
-version: "1.0.1"
+version: "1.0.2"
 author: 冠宁技术服务
 allowed-tools: Read
 examples_zh:
