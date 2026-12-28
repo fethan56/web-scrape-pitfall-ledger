@@ -2,10 +2,10 @@
 name: web-scrape-pitfall-ledger
 display_name: AI 网页链接抓取高效避坑指南
 display_name_en: Web Link Scraping Guide - 45 Field-Tested Pitfall Fixes
-description: 网页链接抓取、网页抓取、视频下载、评论采集、音频转文字的高效避坑指南，收录 45 条实战踩坑，每条带现象、根因、拦截方式与复发次数。覆盖头条/西瓜、微信视频号、抖音、B站等平台的字段漂移、假视频文件、回流链接、Cookie 风控、评论非全量、长音频静默截断、专名识别错误、纯音乐误判、归档过期等真实故障。当用户说"帮我抓这个链接""这个网页抓不到""视频下载失败""爬虫被封了""评论抓不全""视频转文字出错""抓取结果不对"时使用。内含六份平台分册、一份交付前检查清单、一份拦截设施设计指南（分类器/输出契约/失败交付卡/幂等去重/音频体检五套设施的设计方法）。纯知识包，离线可读，不联网、不需要 API Key、不需装任何脚本。触发词：网页链接抓取、链接抓取、链接下载、网页抓取、爬虫、反爬、抓取失败、视频下载、视频号下载、抖音下载、头条视频、评论采集、逐字稿、音频转文字、语音识别、字段漂移、风控、Cookie 失效。
-description_zh: 网页抓取、视频下载、评论采集、音频转文字的全流程避坑台账，收录 45 条实战踩坑，每条带现象、根因、拦截方式与复发次数。覆盖头条/西瓜、视频号、抖音、B站等平台的字段漂移、假视频文件、回流链接、Cookie 风控、评论非全量、长音频静默截断、专名识别错、纯音乐误判、归档过期等真实故障。当用户说"帮我抓这个链接""这个网页抓不到""视频下载失败""爬虫被封了""评论抓不全""视频转文字出错"时使用。内含六份平台分册、一份交付前检查清单、一份拦截设施设计指南（分类器/输出契约/失败交付卡/幂等去重/音频体检五套设施的设计方法）。纯知识包，离线可读。触发词：网页抓取、爬虫、反爬、抓取失败、视频下载、视频号、抖音、头条、评论采集、逐字稿、音频转文字、字段漂移、风控、Cookie 失效。
-description_en: A field-tested pitfall ledger for web scraping, video downloading, comment collection and audio transcription. 45 real failures, each with symptom, root cause, how it was blocked, and recurrence count. Covers Toutiao/Xigua, WeChat Channels, Douyin and Bilibili - field drift, fake video files, share-reflux links, cookie risk control, partial comment sets, silently truncated transcripts, misheard proper nouns, music mistaken for speech, expired archive links. Use when a scrape fails, a video will not download, comments come back partial, or a transcript looks wrong. Ships six platform volumes, a pre-delivery checklist and a design guide for five interception mechanisms. Pure knowledge pack, offline, no API key, no scripts. Keywords - web scraping, crawler, anti-bot, video download, transcription.
-version: "1.0.2"
+description: 网页抓取、视频下载、评论采集、音频转文字踩坑时用：帮我抓这个链接、这个网页抓不到、视频下载失败、爬虫被封了、评论抓不全、视频转文字出错、抓取结果不对。输出一份 45 条实战台账，覆盖头条/西瓜、微信视频号、抖音、B站，每条给出现象、根因、拦法与复发次数。触发词：网页链接抓取、链接抓取、链接下载、网页抓取、爬虫、反爬、抓取失败、视频下载、视频号下载、抖音下载、头条视频、评论采集、逐字稿、音频转文字、语音识别、字段漂移、风控、Cookie 失效。
+description_zh: 网页抓取、视频下载、评论采集、音频转文字踩坑时用：帮我抓这个链接、这个网页抓不到、视频下载失败、爬虫被封了、评论抓不全、视频转文字出错、抓取结果不对。输出一份 45 条实战台账，覆盖头条/西瓜、微信视频号、抖音、B站，每条给出现象、根因、拦法与复发次数。触发词：网页链接抓取、链接抓取、链接下载、网页抓取、爬虫、反爬、抓取失败、视频下载、视频号下载、抖音下载、头条视频、评论采集、逐字稿、音频转文字、语音识别、字段漂移、风控、Cookie 失效。
+description_en: Use when a web scrape fails, a video won't download, comments come back partial, or a transcript looks wrong. Output — a 45-pitfall ledger, each with symptom, cause and fix. Keywords — web scraping, crawler, anti-bot, video download, transcription, cookie.
+version: "1.0.3"
 author: 冠宁技术服务
 allowed-tools: Read
 examples_zh:
@@ -43,7 +43,7 @@ examples_en:
 | 归档交付 | "归档""存下来""整理成文档" |
 | 设计抓取工具 | "怎么防止重复下载""怎么判断抓失败了""怎么做失败兜底" |
 
-## 四步用法
+## 五步用法
 
 ### 第 1 步：认平台（3 秒）
 
@@ -67,7 +67,21 @@ examples_en:
 
 ### 第 4 步：交付前过检查清单
 
-`references/07_checklist.md` 是一张能打勾的表，共 20 项：通用铁律 5 项（任何任务必过）+ 抓视频 6 项 + 抓文章 5 项 + 出报告 4 项。缺哪条当场能指出来，别等交付完了被追问。
+`references/07_checklist.md` 是一张能打勾的表，共 21 项：通用铁律 6 项（任何任务必过）+ 抓视频 6 项 + 抓文章 5 项 + 出报告 4 项。缺哪条当场能指出来，别等交付完了被追问。
+
+### 第 5 步：核心内容提炼并前置（所有链接类型必做）
+
+**不管是视频、音频还是文章，抓完必须提炼出核心内容总结，两处硬落位，缺一处视为没交付：**
+
+1. **归档文档开头**：放在元信息表之后、逐字稿/正文之前，结论先行，让读者不用翻完几万字逐字稿就知道「里面到底讲了什么」。
+2. **对话推送消息**：紧跟「一句话总结」之后附上这份核心内容，再接摘要与业务建议。
+
+提炼口径（不是复述标题，也不是贴摘要）：
+- **一句话核心**：用一句判断句点破作者真正的主张；
+- **结构化骨架**：按内容选表格或分点列出主干（如四问四答、核心论点、关键案例、操作链路）；
+- **硬伤提示**：无出处数字、移用引典、概念混用单列一行，指向事实核查表，别让提炼把原话中的硬伤一起背书。
+
+> 这条适用于「链接抓取→提炼→归档」全链路，与载体无关；只给逐字稿或只给一句话总结，都不算完成提炼。
 
 ## 五阶段标准流程图（v1.0.1 新增）
 
@@ -77,11 +91,11 @@ examples_en:
 |---|---|---|
 | 01 触发 | 收到链接即执行 | 第一动作开抓，不追问意图、不等额外指令；链接本身就是指令 |
 | 02 准备 | 动手前先查四件事 | 查验收标准/坑位台账/归档索引/归属路由表；按平台分流选工具 |
-| 03 抓取处理 | 一口气跑完，不中途请示 | 元信息+正文/逐字稿（默认 90 秒段转写）→评论五步→事实核查表 |
-| 04 归档交付 | 只留结果 | 成文·命名·双查重·机器门禁 FAIL 清零→清过程件→呈现成稿→追加索引→写日志 |
-| 05 推送 | 对话消息直接发 | 一句话总结+摘要+业务建议，详情进归档文档不堆全文 |
+| 03 抓取处理 | 一口气跑完，不中途请示 | 元信息+正文/逐字稿（默认 90 秒段转写）→**核心内容提炼**→评论五步→事实核查表 |
+| 04 归档交付 | 只留结果 | **核心内容提炼放文档开头（元信息表后、正文前）**→成文·命名·双查重·机器门禁 FAIL 清零→清过程件→呈现成稿→追加索引→写日志 |
+| 05 推送 | 对话消息直接发 | **一句话总结+核心内容+摘要+业务建议**，详情进归档文档不堆全文 |
 
-**两条节奏规矩**：① 抓取归档一口气跑完，不中途分步请示；分步请示只留给写稿/方案类创作任务。② 全程护栏——拿不到就标边界不编，同一错改两次升检查项、三次写脚本拦。
+**三条节奏规矩**：① 抓取归档一口气跑完，不中途分步请示；分步请示只留给写稿/方案类创作任务。② 全程护栏——拿不到就标边界不编，同一错改两次升检查项、三次写脚本拦。③ **视频/音频/文章一律提炼核心内容，文档开头与对话推送两处落位，缺一处不算交付**（见「第 5 步」）。
 
 ## 资产索引
 
@@ -92,8 +106,8 @@ examples_en:
 | 3 | `references/03_wechat-channels.md` | 微信视频号（假 mp4、两步 token、沙箱路径、CDN 寿命） | 9 |
 | 4 | `references/04_douyin.md` | 抖音（yt-dlp 不可用、评论非全量、不稳定重试） | 3 |
 | 5 | `references/05_transcription.md` | 转写与语音（静默截断、切段、幻觉、专名、纯音乐） | 9 |
-| 6 | `references/06_delivery.md` | 归档与交付（过程件清理、路径过期、双查重、索引追加） | 8 |
-| 7 | `references/07_checklist.md` | 交付前检查清单（四类分组，可逐项打勾） | 20 项 |
+| 6 | `references/06_delivery.md` | 归档与交付（过程件清理、路径过期、双查重、索引追加、核心提炼前置） | 9 |
+| 7 | `references/07_checklist.md` | 交付前检查清单（四类分组，可逐项打勾） | 21 项 |
 | 8 | `references/08_interception-design.md` | 拦截设施设计（五套设施的判定逻辑与阈值思路） | 5 套 |
 | 9 | `assets/workflow.svg` | 五阶段标准流程图（可视图，从触发到推送一条线） | 1 张 |
 
