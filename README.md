@@ -13,8 +13,8 @@ web-scrape-pitfall-ledger/
 │   ├── 03_wechat-channels.md         微信视频号（9 条）
 │   ├── 04_douyin.md                  抖音（3 条）
 │   ├── 05_transcription.md           转写与语音识别（9 条）
-│   ├── 06_delivery.md                归档与交付（8 条）
-│   ├── 07_checklist.md               交付前检查清单（20 项）
+│   ├── 06_delivery.md                归档与交付（10 条）
+│   ├── 07_checklist.md               交付前检查清单（22 项）
 │   └── 08_interception-design.md     拦截设施设计指南（5 套设施）
 └── assets/
     └── workflow.svg                  五阶段标准流程图（v1.0.1 新增）
